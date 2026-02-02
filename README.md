@@ -4,7 +4,9 @@ Dashboard interativo desenvolvido em Python com Streamlit para análise de salá
 
 ## Preview
 
-![Preview do Dashboard](img/dashboard)
+<img width="1615" height="920" alt="1" src="https://github.com/user-attachments/assets/ff4ed616-c23b-44bc-8cd9-cf76eb8da2ec" />
+
+<img width="1908" height="861" alt="2" src="https://github.com/user-attachments/assets/fe136ebe-868d-4b79-8c18-a11409c02c94" />
 
 ## Sobre o Projeto
 
